@@ -1,0 +1,235 @@
+{
+  "version": "2.0",
+  "description": "BIROE v2: Analytical Category-Based Rule Engine Configuration",
+
+  "global_settings": {
+    "time_windows": ["5m", "15m", "1h", "24h", "7d", "30d"],
+    "default_severity": "LOW",
+    "scoring_enabled": true,
+    "max_risk_score": 100
+  },
+
+  "data_sources": {
+    "user_events": {
+      "collection": "user-events",
+      "fields": ["userId", "eventType", "timestamp", "ip", "device", "location"]
+    },
+    "bet_events": {
+      "collection": "bet-events",
+      "fields": ["userId", "stake", "odds", "marketId", "timestamp"]
+    },
+    "wallet_events": {
+      "collection": "wallet-events",
+      "fields": ["userId", "type", "amount", "timestamp"]
+    },
+    "settled_bets": {
+      "collection": "SportSettleBet",
+      "fields": ["userId", "stake", "pl", "marketId", "eventId", "sport", "createdAt"]
+    }
+  },
+
+  "metrics_definitions": {
+    "login_count": {
+      "description": "Number of login events",
+      "formula": "count(eventType == 'login')"
+    },
+    "unique_ips": {
+      "description": "Distinct IP count",
+      "formula": "distinct_count(ip)"
+    },
+    "device_switch_rate": {
+      "description": "Device switching frequency",
+      "formula": "distinct_count(device) / total_sessions"
+    },
+    "activity_burst_score": {
+      "description": "Spike in activity",
+      "formula": "events_5m / avg_events_1h"
+    },
+    "geo_movement_count": {
+      "description": "Location changes",
+      "formula": "distinct_count(location)"
+    },
+    "total_bets": {
+      "description": "Total number of bets",
+      "formula": "count(*)"
+    },
+    "winning_bets": {
+      "description": "Number of winning bets",
+      "formula": "count(pl > 0)"
+    },
+    "win_rate": {
+      "description": "Winning percentage",
+      "formula": "winning_bets / total_bets"
+    },
+    "total_stake": {
+      "description": "Total stake",
+      "formula": "sum(stake)"
+    },
+    "net_profit": {
+      "description": "Total PL",
+      "formula": "sum(pl)"
+    },
+    "roi": {
+      "description": "Return on investment",
+      "formula": "net_profit / total_stake"
+    }
+  },
+
+  "rules": [
+    {
+      "id": "UA001",
+      "name": "High Login Frequency",
+      "category": "behavioral",
+      "type": "TRACKING_ONLY",
+      "condition": {
+        "metric": "login_count",
+        "operator": ">",
+        "value": 10,
+        "time_window": "15m"
+      },
+      "impact": {
+        "risk_score": 20,
+        "severity": "MEDIUM"
+      },
+      "explanation": "High volume of login attempts detected in a short window."
+    },
+    {
+      "id": "UA002",
+      "name": "Multiple IP Usage",
+      "category": "behavioral",
+      "type": "TRACKING_ONLY",
+      "condition": {
+        "metric": "unique_ips",
+        "operator": ">",
+        "value": 3,
+        "time_window": "1h"
+      },
+      "impact": {
+        "risk_score": 25,
+        "severity": "HIGH"
+      },
+      "explanation": "User is accessing the account from multiple distinct IP addresses simultaneously."
+    },
+    {
+      "id": "UA004",
+      "name": "Activity Burst",
+      "category": "behavioral",
+      "type": "TRACKING_ONLY",
+      "condition": {
+        "metric": "activity_burst_score",
+        "operator": ">",
+        "value": 3
+      },
+      "impact": {
+        "risk_score": 30,
+        "severity": "HIGH"
+      },
+      "explanation": "Sudden spike in user interactions compared to historical baseline."
+    },
+    {
+      "id": "PR001",
+      "name": "Consistent Winner (All-Time)",
+      "category": "performance",
+      "type": "ACTIONABLE",
+      "condition": {
+        "all": [
+          { "metric": "win_rate", "operator": ">", "value": 0.60, "time_window": "30d" },
+          { "metric": "roi", "operator": ">", "value": 0.05, "time_window": "30d" }
+        ]
+      },
+      "impact": {
+        "betfair_adjustment": 10,
+        "risk_score": 40,
+        "severity": "HIGH"
+      },
+      "explanation": "User demonstrates sustained profitability over a 30-day window."
+    },
+    {
+      "id": "PR002",
+      "name": "High Profit Spike (24h)",
+      "category": "performance",
+      "type": "ACTIONABLE",
+      "condition": {
+        "metric": "net_profit",
+        "operator": ">",
+        "value": 50000,
+        "time_window": "24h"
+      },
+      "impact": {
+        "betfair_adjustment": 20,
+        "risk_score": 60,
+        "severity": "CRITICAL"
+      },
+      "explanation": "Exceptional profit spike detected within a 24-hour period."
+    },
+    {
+      "id": "PR003",
+      "name": "Market Dominance",
+      "category": "performance",
+      "type": "ACTIONABLE",
+      "condition": {
+        "all": [
+          { "metric": "win_rate", "operator": ">", "value": 0.80, "time_window": "7d" },
+          { "metric": "total_bets", "operator": ">", "value": 15, "time_window": "7d" }
+        ]
+      },
+      "impact": {
+        "betfair_adjustment": 15,
+        "risk_score": 45,
+        "severity": "HIGH"
+      },
+      "explanation": "User is dominating a specific market segment with an abnormally high win rate."
+    },
+    {
+      "id": "PR004",
+      "name": "Consistent Loser (Relief)",
+      "category": "performance",
+      "type": "ACTIONABLE",
+      "condition": {
+        "all": [
+          { "metric": "win_rate", "operator": "<", "value": 0.35, "time_window": "14d" },
+          { "metric": "roi", "operator": "<", "value": -0.15, "time_window": "14d" }
+        ]
+      },
+      "impact": {
+        "betfair_adjustment": -10,
+        "risk_score": -20,
+        "severity": "LOW"
+      },
+      "explanation": "User has sustained significant losses; recommended reduction in Betfair percentage to retain more stake."
+    }
+  ],
+
+  "decision_engine": {
+    "risk_bands": [
+      { "min": 0, "max": 20, "label": "LOW", "action": "STAY_LOCAL" },
+      { "min": 21, "max": 50, "label": "MEDIUM", "action": "MONITOR" },
+      { "min": 51, "max": 80, "label": "HIGH", "action": "SQUEEZE_BETFAIR" },
+      { "min": 81, "max": 100, "label": "CRITICAL", "action": "MAX_BETFAIR" }
+    ],
+
+    "dynamic_actions": {
+      "betfair_percentage": {
+        "min": 0,
+        "max": 100,
+        "default": 20,
+        "apply_mode": "incremental"
+      }
+    }
+  },
+
+  "ai_interpretation_layer": {
+    "modes": [
+      {
+        "id": "PERFORMANCE_ANALYSIS",
+        "focus": ["totalPl","winRate", "roi", "totalStake", "winCount", "lossCount", "betCount","backCount", "layCount", "monthlyRoi", "dailyRoi", "recentPl", "recentBets"],
+        "goal": "Explain financial performance and justify Betfair % changes."
+      },
+      {
+        "id": "BEHAVIORAL_ANALYSIS",
+        "focus": ["login_count", "unique_ips", "activity_burst_score", "device_switch_rate"],
+        "goal": "Profile user habits and flag unnatural behavior without making financial changes."
+      }
+    ]
+  }
+}

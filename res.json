@@ -1,0 +1,527 @@
+{
+    "data": {
+        "summary": {
+            "userId": "68a2dad28741fba67306b27c",
+            "username": "hanuman01",
+            "role": 7
+        },
+        "hierarchy": {
+            "sports": [
+                {
+                    "_id": "69de3eedf95b59d7ecf609dc",
+                    "userId": "68a2dad28741fba67306b27c",
+                    "sportId": {
+                        "_id": "6617d107b0edb1c713e706d7",
+                        "name": "Cricket"
+                    },
+                    "__v": 0,
+                    "backCount": 1350,
+                    "betCount": 2926,
+                    "betfairCost": 5374797343.85,
+                    "createdAt": "2026-04-14T13:19:41.745Z",
+                    "layCount": 1576,
+                    "layerCost": 0,
+                    "pl": 139333341,
+                    "totalLiability": 0,
+                    "totalStake": 8973596228,
+                    "updatedAt": "2026-04-14T13:19:41.745Z",
+                    "sportName": "Cricket"
+                }
+            ],
+            "topMarkets": [
+                {
+                    "_id": "69de3ed0f95b59d7ecf5534f",
+                    "marketId": "6953c51151dc0a82d00e1031",
+                    "userId": "68a2dad28741fba67306b27c",
+                    "__v": 0,
+                    "backCount": 21,
+                    "betCount": 25,
+                    "betfairCost": 70360334.55000001,
+                    "createdAt": "2026-04-14T13:19:12.143Z",
+                    "eventId": {
+                        "_id": "6953c51651dc0a82d00e103d",
+                        "name": "Dubai Capitals v Abu Dhabi Knight Riders"
+                    },
+                    "layCount": 4,
+                    "layerCost": 0,
+                    "leagueId": {
+                        "_id": "67809bbc6f7da9f5ca5460f2",
+                        "name": "International League T20"
+                    },
+                    "marketName": "Match Odds",
+                    "pl": 47390843,
+                    "sportId": {
+                        "_id": "6617d107b0edb1c713e706d7",
+                        "name": "Cricket"
+                    },
+                    "totalLiability": 0,
+                    "totalStake": 127927881,
+                    "updatedAt": "2026-04-14T13:19:12.143Z",
+                    "sportName": "Cricket",
+                    "leagueName": "International League T20",
+                    "eventName": "Dubai Capitals v Abu Dhabi Knight Riders"
+                },
+                {
+                    "_id": "69de3ebdf95b59d7ecf52a04",
+                    "marketId": "6900c77851dc0a83ff6b3bca",
+                    "userId": "68a2dad28741fba67306b27c",
+                    "__v": 0,
+                    "backCount": 11,
+                    "betCount": 32,
+                    "betfairCost": 45620426.5,
+                    "createdAt": "2026-04-14T13:18:53.296Z",
+                    "eventId": {
+                        "_id": "6900c77e51dc0a82a2730c37",
+                        "name": "Bangladesh v West Indies"
+                    },
+                    "layCount": 21,
+                    "layerCost": 0,
+                    "leagueId": {
+                        "_id": "661ecc04d8ae5022280b551f",
+                        "name": "International Twenty20 Matches"
+                    },
+                    "marketName": "Match Odds",
+                    "pl": 41403676,
+                    "sportId": {
+                        "_id": "6617d107b0edb1c713e706d7",
+                        "name": "Cricket"
+                    },
+                    "totalLiability": 0,
+                    "totalStake": 82946230,
+                    "updatedAt": "2026-04-14T13:18:53.296Z",
+                    "sportName": "Cricket",
+                    "leagueName": "International Twenty20 Matches",
+                    "eventName": "Bangladesh v West Indies"
+                },
+                {
+                    "_id": "69de3edcf95b59d7ecf56e07",
+                    "marketId": "69797d7851dc0a84534c6367",
+                    "userId": "68a2dad28741fba67306b27c",
+                    "__v": 0,
+                    "backCount": 10,
+                    "betCount": 29,
+                    "betfairCost": 86665425,
+                    "createdAt": "2026-04-14T13:19:24.551Z",
+                    "eventId": {
+                        "_id": "69797d7d51dc0a7edd3b59c8",
+                        "name": "Pakistan v Australia"
+                    },
+                    "layCount": 19,
+                    "layerCost": 0,
+                    "leagueId": {
+                        "_id": "661ecc04d8ae5022280b551f",
+                        "name": "International Twenty20 Matches"
+                    },
+                    "marketName": "Match Odds",
+                    "pl": 41117115,
+                    "sportId": {
+                        "_id": "6617d107b0edb1c713e706d7",
+                        "name": "Cricket"
+                    },
+                    "totalLiability": 0,
+                    "totalStake": 123807750,
+                    "updatedAt": "2026-04-14T13:19:24.551Z",
+                    "sportName": "Cricket",
+                    "leagueName": "International Twenty20 Matches",
+                    "eventName": "Pakistan v Australia"
+                },
+                {
+                    "_id": "69de3ea8f95b59d7ecf4fa5d",
+                    "marketId": "69663fec51dc0a84534c6096",
+                    "userId": "68a2dad28741fba67306b27c",
+                    "__v": 0,
+                    "backCount": 3,
+                    "betCount": 27,
+                    "betfairCost": 55270462.50000001,
+                    "createdAt": "2026-04-14T13:18:32.619Z",
+                    "eventId": {
+                        "_id": "69663ff151dc0a84534c60a2",
+                        "name": "Pretoria Capitals v Paarl Royals"
+                    },
+                    "layCount": 24,
+                    "layerCost": 0,
+                    "leagueId": {
+                        "_id": "6777deac6f7da971ba173d06",
+                        "name": "SA20"
+                    },
+                    "marketName": "Match Odds",
+                    "pl": 39519157,
+                    "sportId": {
+                        "_id": "6617d107b0edb1c713e706d7",
+                        "name": "Cricket"
+                    },
+                    "totalLiability": 0,
+                    "totalStake": 100491750,
+                    "updatedAt": "2026-04-14T13:18:32.619Z",
+                    "sportName": "Cricket",
+                    "leagueName": "SA20",
+                    "eventName": "Pretoria Capitals v Paarl Royals"
+                },
+                {
+                    "_id": "69de3e9cf95b59d7ecf4df80",
+                    "userId": "68a2dad28741fba67306b27c",
+                    "marketId": "6995a54b51dc0a7edd3b5cdd",
+                    "__v": 0,
+                    "backCount": 16,
+                    "betCount": 30,
+                    "betfairCost": 72157960,
+                    "createdAt": "2026-04-14T13:18:20.644Z",
+                    "eventId": {
+                        "_id": "6995a55651dc0a84a4369174",
+                        "name": "Sri Lanka v Zimbabwe"
+                    },
+                    "layCount": 14,
+                    "layerCost": 0,
+                    "leagueId": null,
+                    "marketName": "Match Odds",
+                    "pl": 33147500,
+                    "sportId": {
+                        "_id": "6617d107b0edb1c713e706d7",
+                        "name": "Cricket"
+                    },
+                    "totalLiability": 0,
+                    "totalStake": 103082800,
+                    "updatedAt": "2026-04-14T13:18:20.644Z",
+                    "sportName": "Cricket",
+                    "leagueName": "Unknown League",
+                    "eventName": "Sri Lanka v Zimbabwe"
+                },
+                {
+                    "_id": "69de3e92f95b59d7ecf4c9cf",
+                    "userId": "68a2dad28741fba67306b27c",
+                    "marketId": "6997122651dc0a7edb1e5d58",
+                    "__v": 0,
+                    "backCount": 8,
+                    "betCount": 37,
+                    "betfairCost": 54384000.00000001,
+                    "createdAt": "2026-04-14T13:18:10.651Z",
+                    "eventId": {
+                        "_id": "6997122f51dc0a13b323b673",
+                        "name": "Sri Lanka v England"
+                    },
+                    "layCount": 29,
+                    "layerCost": 0,
+                    "leagueId": null,
+                    "marketName": "Match Odds",
+                    "pl": 30740550,
+                    "sportId": {
+                        "_id": "6617d107b0edb1c713e706d7",
+                        "name": "Cricket"
+                    },
+                    "totalLiability": 0,
+                    "totalStake": 98880000,
+                    "updatedAt": "2026-04-14T13:18:10.651Z",
+                    "sportName": "Cricket",
+                    "leagueName": "Unknown League",
+                    "eventName": "Sri Lanka v England"
+                },
+                {
+                    "_id": "69de3eccf95b59d7ecf54bd7",
+                    "userId": "68a2dad28741fba67306b27c",
+                    "marketId": "6969410051dc0a845265d5c4",
+                    "__v": 0,
+                    "backCount": 1,
+                    "betCount": 13,
+                    "betfairCost": 33000000.000000004,
+                    "createdAt": "2026-04-14T13:19:08.802Z",
+                    "eventId": {
+                        "_id": "6969410651dc0ae57a3dd913",
+                        "name": "Joburg Super Kings v Pretoria Capitals"
+                    },
+                    "layCount": 12,
+                    "layerCost": 0,
+                    "leagueId": {
+                        "_id": "6777deac6f7da971ba173d06",
+                        "name": "SA20"
+                    },
+                    "marketName": "Match Odds",
+                    "pl": 29571000,
+                    "sportId": {
+                        "_id": "6617d107b0edb1c713e706d7",
+                        "name": "Cricket"
+                    },
+                    "totalLiability": 0,
+                    "totalStake": 60000000,
+                    "updatedAt": "2026-04-14T13:19:08.802Z",
+                    "sportName": "Cricket",
+                    "leagueName": "SA20",
+                    "eventName": "Joburg Super Kings v Pretoria Capitals"
+                },
+                {
+                    "_id": "69de3ea3f95b59d7ecf4ef06",
+                    "userId": "68a2dad28741fba67306b27c",
+                    "marketId": "69b78d6051dc0a844d7d6cad",
+                    "__v": 0,
+                    "backCount": 14,
+                    "betCount": 24,
+                    "betfairCost": 47502345.00000001,
+                    "createdAt": "2026-04-14T13:18:27.589Z",
+                    "eventId": {
+                        "_id": "69b78d6451dc0a844d7d6cbb",
+                        "name": "New Zealand v South Africa"
+                    },
+                    "layCount": 10,
+                    "layerCost": 0,
+                    "leagueId": {
+                        "_id": "661ecc04d8ae5022280b551f",
+                        "name": "International Twenty20 Matches"
+                    },
+                    "marketName": "Match Odds",
+                    "pl": 27823737,
+                    "sportId": {
+                        "_id": "6617d107b0edb1c713e706d7",
+                        "name": "Cricket"
+                    },
+                    "totalLiability": 0,
+                    "totalStake": 86367900,
+                    "updatedAt": "2026-04-14T13:18:27.589Z",
+                    "sportName": "Cricket",
+                    "leagueName": "International Twenty20 Matches",
+                    "eventName": "New Zealand v South Africa"
+                },
+                {
+                    "_id": "69de3ed4f95b59d7ecf55cee",
+                    "userId": "68a2dad28741fba67306b27c",
+                    "marketId": "6954d2f951dc0a849f301449",
+                    "__v": 0,
+                    "backCount": 3,
+                    "betCount": 12,
+                    "betfairCost": 23392243.6,
+                    "createdAt": "2026-04-14T13:19:16.521Z",
+                    "eventId": {
+                        "_id": "6954d30051dc0a849f301459",
+                        "name": "Brisbane Heat v Melbourne Stars"
+                    },
+                    "layCount": 9,
+                    "layerCost": 0,
+                    "leagueId": {
+                        "_id": "67546eeb6f7da9aa88780201",
+                        "name": "Twenty20 Big Bash"
+                    },
+                    "marketName": "Match Odds",
+                    "pl": 26477183,
+                    "sportId": {
+                        "_id": "6617d107b0edb1c713e706d7",
+                        "name": "Cricket"
+                    },
+                    "totalLiability": 0,
+                    "totalStake": 42531352,
+                    "updatedAt": "2026-04-14T13:19:16.521Z",
+                    "sportName": "Cricket",
+                    "leagueName": "Twenty20 Big Bash",
+                    "eventName": "Brisbane Heat v Melbourne Stars"
+                },
+                {
+                    "_id": "69de3e9ff95b59d7ecf4e616",
+                    "marketId": "69266abe51dc0acc6e646ae8",
+                    "userId": "68a2dad28741fba67306b27c",
+                    "__v": 0,
+                    "backCount": 18,
+                    "betCount": 41,
+                    "betfairCost": 93569658.60000001,
+                    "createdAt": "2026-04-14T13:18:23.594Z",
+                    "eventId": {
+                        "_id": "69266ac451dc0acc6e646afd",
+                        "name": "Pakistan v Sri Lanka"
+                    },
+                    "layCount": 23,
+                    "layerCost": 0,
+                    "leagueId": {
+                        "_id": "661ecc04d8ae5022280b551f",
+                        "name": "International Twenty20 Matches"
+                    },
+                    "marketName": "Match Odds",
+                    "pl": 24782133,
+                    "sportId": {
+                        "_id": "6617d107b0edb1c713e706d7",
+                        "name": "Cricket"
+                    },
+                    "totalLiability": 0,
+                    "totalStake": 170126652,
+                    "updatedAt": "2026-04-14T13:18:23.594Z",
+                    "sportName": "Cricket",
+                    "leagueName": "International Twenty20 Matches",
+                    "eventName": "Pakistan v Sri Lanka"
+                }
+            ]
+        },
+        "behavioral": {
+            "recentTimeframes": [
+                {
+                    "_id": "69de3ef7f95b59d7ecf6386e",
+                    "timeframe": "daily",
+                    "timestamp": "2026-03-27T00:00:00.000Z",
+                    "userId": "68a2dad28741fba67306b27c",
+                    "__v": 0,
+                    "backCount": 1,
+                    "betCount": 5,
+                    "betfairCost": 12111000.000000002,
+                    "createdAt": "2026-04-14T13:19:51.021Z",
+                    "layCount": 4,
+                    "layerCost": 0,
+                    "pl": -11087400,
+                    "totalLiability": 0,
+                    "totalStake": 22020000,
+                    "updatedAt": "2026-04-14T13:19:51.021Z"
+                },
+                {
+                    "_id": "69de3ef7f95b59d7ecf63cfe",
+                    "timeframe": "daily",
+                    "timestamp": "2026-03-26T00:00:00.000Z",
+                    "userId": "68a2dad28741fba67306b27c",
+                    "__v": 0,
+                    "backCount": 5,
+                    "betCount": 11,
+                    "betfairCost": 24328700.000000004,
+                    "createdAt": "2026-04-14T13:19:51.431Z",
+                    "layCount": 6,
+                    "layerCost": 0,
+                    "pl": 6356825,
+                    "totalLiability": 0,
+                    "totalStake": 44234000,
+                    "updatedAt": "2026-04-14T13:19:51.431Z"
+                },
+                {
+                    "_id": "69de3ef3f95b59d7ecf613f4",
+                    "timestamp": "2026-03-25T00:00:00.000Z",
+                    "userId": "68a2dad28741fba67306b27c",
+                    "timeframe": "daily",
+                    "__v": 0,
+                    "backCount": 26,
+                    "betCount": 50,
+                    "betfairCost": 70245780.00000001,
+                    "createdAt": "2026-04-14T13:19:47.614Z",
+                    "layCount": 24,
+                    "layerCost": 0,
+                    "pl": -3830178,
+                    "totalLiability": 0,
+                    "totalStake": 127719600,
+                    "updatedAt": "2026-04-14T13:19:47.614Z"
+                },
+                {
+                    "_id": "69de3ef6f95b59d7ecf633af",
+                    "timeframe": "daily",
+                    "timestamp": "2026-03-22T00:00:00.000Z",
+                    "userId": "68a2dad28741fba67306b27c",
+                    "__v": 0,
+                    "backCount": 34,
+                    "betCount": 69,
+                    "betfairCost": 96716028.75000001,
+                    "createdAt": "2026-04-14T13:19:50.584Z",
+                    "layCount": 35,
+                    "layerCost": 0,
+                    "pl": 2425892,
+                    "totalLiability": 0,
+                    "totalStake": 175847325,
+                    "updatedAt": "2026-04-14T13:19:50.584Z"
+                },
+                {
+                    "_id": "69de3ef8f95b59d7ecf6459e",
+                    "timeframe": "daily",
+                    "timestamp": "2026-03-20T00:00:00.000Z",
+                    "userId": "68a2dad28741fba67306b27c",
+                    "__v": 0,
+                    "backCount": 16,
+                    "betCount": 29,
+                    "betfairCost": 40408500.00000001,
+                    "createdAt": "2026-04-14T13:19:52.268Z",
+                    "layCount": 13,
+                    "layerCost": 0,
+                    "pl": -1669500,
+                    "totalLiability": 0,
+                    "totalStake": 73470000,
+                    "updatedAt": "2026-04-14T13:19:52.268Z"
+                },
+                {
+                    "_id": "69de3ef7f95b59d7ecf63be8",
+                    "timeframe": "daily",
+                    "timestamp": "2026-03-17T00:00:00.000Z",
+                    "userId": "68a2dad28741fba67306b27c",
+                    "__v": 0,
+                    "backCount": 14,
+                    "betCount": 24,
+                    "betfairCost": 47502345.00000001,
+                    "createdAt": "2026-04-14T13:19:51.333Z",
+                    "layCount": 10,
+                    "layerCost": 0,
+                    "pl": 27823737,
+                    "totalLiability": 0,
+                    "totalStake": 86367900,
+                    "updatedAt": "2026-04-14T13:19:51.333Z"
+                },
+                {
+                    "_id": "69de3ef7f95b59d7ecf63b2c",
+                    "timeframe": "daily",
+                    "timestamp": "2026-03-15T00:00:00.000Z",
+                    "userId": "68a2dad28741fba67306b27c",
+                    "__v": 0,
+                    "backCount": 0,
+                    "betCount": 1,
+                    "betfairCost": 412500.00000000006,
+                    "createdAt": "2026-04-14T13:19:51.265Z",
+                    "layCount": 1,
+                    "layerCost": 0,
+                    "pl": -300000,
+                    "totalLiability": 0,
+                    "totalStake": 750000,
+                    "updatedAt": "2026-04-14T13:19:51.265Z"
+                },
+                {
+                    "_id": "69de3ef5f95b59d7ecf624c9",
+                    "timeframe": "daily",
+                    "userId": "68a2dad28741fba67306b27c",
+                    "timestamp": "2026-03-04T00:00:00.000Z",
+                    "__v": 0,
+                    "backCount": 6,
+                    "betCount": 17,
+                    "betfairCost": 34650000,
+                    "createdAt": "2026-04-14T13:19:49.225Z",
+                    "layCount": 11,
+                    "layerCost": 0,
+                    "pl": 24730500,
+                    "totalLiability": 0,
+                    "totalStake": 63000000,
+                    "updatedAt": "2026-04-14T13:19:49.225Z"
+                },
+                {
+                    "_id": "69de3ef8f95b59d7ecf644b3",
+                    "timeframe": "daily",
+                    "timestamp": "2026-03-03T00:00:00.000Z",
+                    "userId": "68a2dad28741fba67306b27c",
+                    "__v": 0,
+                    "backCount": 15,
+                    "betCount": 16,
+                    "betfairCost": 13012285.000000002,
+                    "createdAt": "2026-04-14T13:19:52.180Z",
+                    "layCount": 1,
+                    "layerCost": 0,
+                    "pl": -8025703,
+                    "totalLiability": 0,
+                    "totalStake": 23658700,
+                    "updatedAt": "2026-04-14T13:19:52.180Z"
+                },
+                {
+                    "_id": "69de3ef5f95b59d7ecf627e7",
+                    "timestamp": "2026-03-01T00:00:00.000Z",
+                    "userId": "68a2dad28741fba67306b27c",
+                    "timeframe": "daily",
+                    "__v": 0,
+                    "backCount": 16,
+                    "betCount": 26,
+                    "betfairCost": 17737500,
+                    "createdAt": "2026-04-14T13:19:49.506Z",
+                    "layCount": 10,
+                    "layerCost": 0,
+                    "pl": -951750,
+                    "totalLiability": 0,
+                    "totalStake": 32250000,
+                    "updatedAt": "2026-04-14T13:19:49.506Z"
+                }
+            ]
+        }
+    },
+    "meta": {
+        "code": 1,
+        "message": "User dossier fetched successfully"
+    }
+}
